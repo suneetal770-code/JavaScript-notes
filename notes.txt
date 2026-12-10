@@ -1,10 +1,14 @@
 Machine - It is a dammy, we can give command to the machine for do some task. Also a electornic device (binary number (0 , 1)).
 Translator - It convert human language to machine language and also convert machine language to human language.
-Low Level Language - It is very close to computer hardware. Difficult for humans to understand. It provides direct control over hardware.
+Low Level Language - It is very close to computer hardware. Difficult for humans to understand. 
+                     It provides direct control over hardware.
                      Examples: Machine Language and Assembly Language.
-Middle Level Language - It has features of both high-level and low-level languages. It supports hardware-level programming as well as application development.
+Middle Level Language - It has features of both high-level and low-level languages. 
+                        It supports hardware-level programming as well as application development.
                         Example: C Language.
-High Level Language - Easy for humans to read, write and understand. Uses English-like words and statements. Requires a compiler or interpreter to translate the code.
+High Level Language - Easy for humans to read, write and understand. 
+                      Uses English-like words and statements. 
+                      Requires a compiler or interpreter to translate the code.
                       Examples: Python, Java, C++, JavaScript.
 Difference Between Them :-
 +-----------------+--------------+--------------+----------------+
@@ -27,8 +31,29 @@ Interpreter - It processes the code line by line by line and executes it line by
 Program - A program is a set of instructions written in a programming language to perform a specific task on a computer.
           Example: Calculator program, Banking program, Game program, Website program
 Programming - Programming is the process of writing instructions in a programming language to tell a computer how to perform a specific task.
+              We can give command/instruction by write some program and this program can be in (C, C++, Java, Python, JavaScript)...... are called Programming.
               Example: - Creating websites.
                        - Developing mobile applications.
                        - Making computer games.
                        - Creating software.
-                       
+
+/////  JAVASCRIPT  /////
+
+HISTORY OF JAVASCRIPT :- Created by Brendan Eich at netscape. Initially, it was developed in just 10 days.
+                         Its original name was Mocha.
+                         In 19's websites can work without features. 
+                         Without JavaScript we won't be able to interaction with websites.
+                         The first browser in the world was called Netscape.
+                         JavaScript became an official standard called ECMAScript (ES).
+                         JavaScript can be executed within the browser's console.
+Variable - Value should be varies.A variable is a named identifier associated with a value or storage location that allows us to access and work with that value in a program.
+           Variable is not loyal.
+           In JavaScript, you do not need to specify the data type of the value when creating a variable.
+           Keywords - 1. var and let (can be change)
+                         var is a global scope.
+                         let is a block scope.
+                      2. const (cannot be change)
+Syntax - Set of rules.
+Commants - We use comments to make code more readable. The compiler will process these comments, but it will not execute them.
+           1. Single Line - //
+           2. Multi Line - /* Code */
