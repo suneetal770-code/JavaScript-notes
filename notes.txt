@@ -46,14 +46,28 @@ HISTORY OF JAVASCRIPT :- Created by Brendan Eich at netscape. Initially, it was 
                          The first browser in the world was called Netscape.
                          JavaScript became an official standard called ECMAScript (ES).
                          JavaScript can be executed within the browser's console.
-Variable - Value should be varies.A variable is a named identifier associated with a value or storage location that allows us to access and work with that value in a program.
+Variable - Value should be varies.
+           A variable is a named identifier associated with a value or storage location that allows us to access and work with that value in a program.
            Variable is not loyal.
            In JavaScript, you do not need to specify the data type of the value when creating a variable.
            Keywords - 1. var and let (can be change)
-                         var is a global scope.
-                         let is a block scope.
-                      2. const (cannot be change)
-Syntax - Set of rules.
-Commants - We use comments to make code more readable. The compiler will process these comments, but it will not execute them.
+                         var is a global scope.(old)
+                         let is a local and block scope.Always use.(ES6)
+                      2. const is a block scope.(cannot be change)
+           How to write variable. Syntax:-
+               var a = 45;
+               let b = 45;
+               const c = 67;
+Commants - We use comments to make code more readable. 
+           The compiler will process these comments, but it will not execute them.
            1. Single Line - //
            2. Multi Line - /* Code */
+(==)This is assign the value. It will always store the RHS value into the LHS.
+We can't create a variable with same name in global scope.
+(=)There must always be a variable on the LHS and expression on the RHS.
+Operator - All operator reduce purity.(mai sare operator purety kam karta ha)
+           1. Uniary - Single
+           2. Binary - Double
+           3. Trinary - Tripple
+Arthametic Operator - * , / , + , - , % , ++ , -- , e
+Uniary Operator 5 Examples and codes.
