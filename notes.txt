@@ -74,17 +74,18 @@ Uniary Operator 5 Examples and codes.
 Data Types- There are two types of data type :-
             1. Primitive - String, Null, BigInt, Bool, Symbole, Undefined
             2. Non-Primitive(Reference) - Array, Functions, Objects
-JavaScript cannot supports @ and # . Variable banana ka sama number prefix ma nahi lika saka ta.
-                                     Variable banta sama space nhi da sakata.
-                                     1. clgName- Camle Case. 
-                                     2. Name_Rollen- Snake Case.
-                                     3. FullName- Pascal Case.
+JavaScript cannot supports @ and #. 
+We cannot use a number at the perfix of any variable when creating a variable. 
+We cannot include spaces when creating a variable.
+1. clgName- Camle Case. 
+2. Name_Rollen- Snake Case.
+3. FullName- Pascal Case.
 JavaScript can use only Camle Case for creating variable.
-Post inc variable ki value ko phle print karega then memory mai value ko update karega.
-Pre inc phle value ko update karega then value ko update karega
-Compersion - jab bhi ya operator evaluate hoga to ye true or false mai hi result ko print karega.
-             sine of compersion operator
-Double equals to sirf value check krta hai wo data type check nhi krta hai
-=== value ka sath value ke data type bhi check krta hai
-!= sirf value ko compare karte result dega...
-!== value ke sath value ka data type ko compare krye huwe result print kareg
+Post increment will first print the variable's value then update the valuein memory.(Post inc variable ki value ko phle print karega then memory mai value ko update karega.)
+A pre increment will update the value first then update the value in memory.(Pre inc phle value ko update karega then memory mai value ko update karega)
+Comparsion - Whenever this operator is evaluate, it will yield a result of either true or false.(jab bhi ya operator evaluate hoga to ye true or false mai hi result ko print karega.)
+             Sign of Comparsion operator:-
+             1. The Double equals operator checks the value, but it does check the data type.(Double equals to sirf value check krta hai wo data type check nhi krta hai)
+             2. (===)The operator check the value along with there data type. (value ka sath value ke data type bhi check krta hai)
+             3. (!=)It will provid the result by comparing only the values. (sirf value ko compare karte result dega...)
+             4. (!==)It will compare the value along with its data type and print the result. (value ke sath value ka data type ko compare krye huwe result print kareg)
