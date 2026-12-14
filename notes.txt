@@ -71,3 +71,20 @@ Operator - All operator reduce purity.(mai sare operator purety kam karta ha)
            3. Trinary - Tripple
 Arthametic Operator - * , / , + , - , % , ++ , -- , e
 Uniary Operator 5 Examples and codes.
+Data Types- There are two types of data type :-
+            1. Primitive - String, Null, BigInt, Bool, Symbole, Undefined
+            2. Non-Primitive(Reference) - Array, Functions, Objects
+JavaScript cannot supports @ and # . Variable banana ka sama number prefix ma nahi lika saka ta.
+                                     Variable banta sama space nhi da sakata.
+                                     1. clgName- Camle Case. 
+                                     2. Name_Rollen- Snake Case.
+                                     3. FullName- Pascal Case.
+JavaScript can use only Camle Case for creating variable.
+Post inc variable ki value ko phle print karega then memory mai value ko update karega.
+Pre inc phle value ko update karega then value ko update karega
+Compersion - jab bhi ya operator evaluate hoga to ye true or false mai hi result ko print karega.
+             sine of compersion operator
+Double equals to sirf value check krta hai wo data type check nhi krta hai
+=== value ka sath value ke data type bhi check krta hai
+!= sirf value ko compare karte result dega...
+!== value ke sath value ka data type ko compare krye huwe result print kareg
