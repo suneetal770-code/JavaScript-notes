@@ -89,3 +89,27 @@ Comparsion - Whenever this operator is evaluate, it will yield a result of eithe
              2. (===)The operator check the value along with there data type. (value ka sath value ke data type bhi check krta hai)
              3. (!=)It will provid the result by comparing only the values. (sirf value ko compare karte result dega...)
              4. (!==)It will compare the value along with its data type and print the result. (value ke sath value ka data type ko compare krye huwe result print kareg)
+lodical operator - agar hamne kisi bhi logical operator ke output ko print krwaye to uska result always true or false value mai aayega.
+                   signs (&& - and , || - or , ! - not)
+                   1. AND operator - In AND operator, both condition must be true for the entire statement to be true; If ever one condition is false, so entire statement will be false.
+                      (and operator mai dono condition true hona chahiye tb hi pura statements true hoga or koi ek bhi statement true hoga or koi ek bhi statement false huwa to pure statement false ho jayegi)
+                   2. OR operator - If ever one statement is true the entire statement will be true.
+                      (Agar ek bhi statement true hui to complete statement true ho jayegi)
+                   3. NOT operator
+                   +-----------------------------------+
+                   |   AND     |    OR     |   NOT     |
+                   +-----------+-----------+-----------+
+                   | T | F | F | T | F | T | T | F | T |
+                   | F | F | F | T | T | T | F | F | T |
+                   | T | T | T | F | T | T | T | T | F |
+                   | F | T | F | F | F | F | F | T | T |
+                   | A | N | D | O | R |   | N | O | T |
+                   +-----------+-----------+-----------+
+First preority & operator then | operator and then ! operator
+conditional operator - (control flow statement) 
+                       (agar condition true huwa to if ke andr wali code execute hogi or agar condition false huwe to always code else wali chalegi) 
+                       (for good practice agar ek sai jada condition huwe hm else if() ke andr condition ko likhenge)
+                       (bina if ke koi bhi else statement nhi chala skta ya nhi likh skte likin bina else ke aap if wali statement likh skte ho)
+                       (agar JavaScript mai i/c(interpreter/compiler) ko koi bhi case ki value true mil gai or usko break Keyword nhi mila to wo uss case ke niche jitne bhi case statement hai wo true smijh kr sare value ko execute kr dega)
+                       (agar apne 2 condition banaya or dono same hi condition to (interpreter/compiler) sirf phle wali line ko execute krke terminate ho jayegi)
+                       ()
